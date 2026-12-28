@@ -138,10 +138,19 @@ flowchart TD
 
 ## 👤 9. Author
 
-**Prepared by:** [Armin Khareghat]
-**Role:** Aspiring Data Analyst / MIS Executive  
-**Location:** Surat, Gujarat, India  
-**Connect:** [https://www.linkedin.com/in/armin-khareghat-278486264] | [https://github.com/armin-ai-ml] | [arminkhareghat95@gmail.com]  
+**Prepared by:** Armin Khareghat
+
+**Role:** Aspiring Data Analyst / MIS Executive 
+
+**Location:** Vansda, Gujarat, India 
+
+**Connect:** 
+
+[Linkedin](https://www.linkedin.com/in/armin-khareghat-278486264) 
+
+[Github](https://github.com/armin-ai-ml)
+
+[Email](arminkhareghat95@gmail.com) 
 
 ---
 ⭐ *If you found this case study helpful, feel free to star the repository and connect on LinkedIn!*
