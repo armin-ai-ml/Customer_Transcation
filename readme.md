@@ -138,10 +138,10 @@ flowchart TD
 
 ## 👤 9. Author
 
-**Prepared by:** [Your Name]  
+**Prepared by:** [Armin Khareghat]
 **Role:** Aspiring Data Analyst / MIS Executive  
 **Location:** Surat, Gujarat, India  
-**Connect:** [LinkedIn URL] | [GitHub URL] | [Email Address]  
+**Connect:** [https://www.linkedin.com/in/armin-khareghat-278486264] | [https://github.com/armin-ai-ml] | [arminkhareghat95@gmail.com]  
 
 ---
 ⭐ *If you found this case study helpful, feel free to star the repository and connect on LinkedIn!*
