@@ -10,6 +10,11 @@
 **Tools:** Microsoft Excel (Dynamic Formulas, Pivot Tables, Conditional Formatting, What-If / Scenario Analysis, Linear Regression, RFM/Pareto Modeling, Data QA)  
 **Dataset Period:** April 2024 – April 2025  
 
+## 🎥 Project Explanation
+
+For a detailed explanation of this Customer Transaction Analysis project, including data cleaning, Excel formulas, Pivot Tables, KPI analysis, and dashboard development, please watch the project presentation below.
+
+🔗 **[Watch Project Explanation](https://drive.google.com/file/d/1IknodHq9-90HXsJjMxAl95mn7vXvJNYI/view?usp=sharing)**
 ---
 
 ## 🎯 1. Executive Summary (30-Second Interview Pitch)
